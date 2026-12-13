@@ -35,7 +35,6 @@ touchée au moins une fois.
 | TSPE HGGSP2 | `edurl.fr/ONTHGGSP` | raccourci | tous |
 | ENT | `psn.monlycee.net` | adresse directe | tous |
 | LYCÉE | `cdg-longperrier.fr` | adresse directe, en `http` | tous |
-| Pearltrees | lien de partage Pearltrees | adresse directe | tous |
 | Ré-activ | `reactiv.dane.ac-versailles.fr/reactiv/app/` | adresse directe | tous |
 | IA | `duck.ai` | adresse directe | tous |
 | Casier | `edurl.fr/ehistgeo-casier` | raccourci | tous |
