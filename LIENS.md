@@ -41,11 +41,9 @@ touchée au moins une fois.
 | Casier | `edurl.fr/ehistgeo-casier` | raccourci | tous |
 | Orientation | menu de 3 liens | menu | 2GT6 seulement |
 | Choisir l'HGGSP | menu de 5 liens | menu | 2GT6 seulement |
-| Bac HGGSP | menu de 3 liens | menu | 1SPE et TSPE HGGSP2 |
-| Grand oral | `education.gouv.fr` | adresse directe | 1SPE et TSPE HGGSP2 |
+| Bac HGGSP | menu de 4 liens, dont le Grand oral | menu | 1SPE et TSPE HGGSP2 |
 | Chaîne YT | votre playlist | adresse directe | tous |
 | Aller + loin | menu de 15 liens, en deux sous-groupes | menu | tous |
-| Option Med’IA | chaîne YouTube de l’option | adresse directe | tous |
 
 **1STMG4 ne voit ni les tuiles d'orientation, ni celles de spécialité.**
 
